@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SkillLink | Register</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="container">
+
+<div class="logo">
+<h1>SkillLink</h1>
+</div>
+
+<nav>
+
+<a href="index.html">Home</a>
+
+<a href="register.html" class="active">Register</a>
+
+<a href="professionals.html">Professionals</a>
+
+<a href="about.html">About</a>
+
+</nav>
+
+</div>
+
+</header>
+
+<form id="registerForm">
+
+<h2>Create Professional Profile</h2>
+
+<input
+type="text"
+id="fullname"
+placeholder="Full Name"
+required>
+
+<input
+type="text"
+id="profession"
+placeholder="Profession"
+required>
+
+<input
+type="text"
+id="university"
+placeholder="University"
+required>
+
+<input
+type="text"
+id="school"
+placeholder="Other School / Certification">
+
+<input
+type="number"
+id="experience"
+placeholder="Years of Experience"
+required>
+
+<input
+type="text"
+id="skills"
+placeholder="Skills (Example: HTML, CSS, JavaScript)"
+required>
+
+<input
+type="email"
+id="email"
+placeholder="Email Address"
+required>
+
+<input
+type="tel"
+id="phone"
+placeholder="Phone Number"
+required>
+
+<input
+type="text"
+id="location"
+placeholder="Location"
+required>
+
+<textarea
+id="about"
+placeholder="Tell people about yourself..."
+required></textarea>
+
+<label><strong>Profile Picture</strong></label>
+
+<input
+type="file"
+id="photo"
+accept="image/*">
+
+<div style="text-align:center;margin:25px 0;">
+
+<img
+id="photoPreview"
+src="https://via.placeholder.com/180"
+style="width:180px;height:180px;border-radius:50%;object-fit:cover;">
+
+</div>
+
+<button type="submit">
+
+Create Profile
+
+</button>
+
+</form>
+
+<footer>
+
+<p>
+
+© 2026 SkillLink. All Rights Reserved.
+
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
